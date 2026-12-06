@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAMILY SHOPPING WORLD | Home – City Centre, Durgapur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Banner -->
+  <div class="top-banner">
+    <div class="container top-banner-inner">
+      <div class="banner-left">
+        <span id="storeStatusBadge" class="status-pill status-open">
+          <span class="dot"></span> Open Now
+        </span>
+        <span class="banner-text">8:30 AM – 9:30 PM &bull; Open on All Days</span>
+      </div>
+      <div class="banner-right">
+        <span>Parking Area Right in Front of Store</span>
+        <span class="divider">|</span>
+        <span>Home Delivery in 4–5 km Radius</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <div ><img src="logo.png" width="300">
+          
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html" class="">Products & Prices</a>
+         <a href="gallery.html" class="">Store Gallery</a>
+        <a href="delivery.html" class="">Order on Call</a>
+        <a href="contact.html" class="">Location & Map</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-list-toggle" id="openListBtn" aria-label="Open Call List">
+          <span>Call List</span>
+          <span class="badge-count" id="listCountBadge">0</span>
+        </button>
+        <a href="tel:+919832230329" class="btn-call-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+91 9832230329</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Multi-Page Nav Bar -->
+  <nav class="mobile-nav-strip" aria-label="Mobile Navigation">
+    <div class="container">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html" class="">Products & Prices</a>
+      <a href="delivery.html" class="">Order on Call</a>
+      <a href="contact.html" class="">Location & Map</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          
+          <h2>FAMILY SHOPPING WORLD</h2>
+          <p class="hero-sub">
+           Everyday Groceries, Sweets, Amul Ice Creams &amp; Home Essentials — Ready on One Call. Visit us beside <strong>Jora Hath Circle, City Centre, Durgapur</strong> with dedicated parking right in front of the store, or call us directly for quick home delivery within a <strong>4–5 km radius</strong>.
+          </p>
+<div class="hero-eyebrow">
+            <span class="amber-tag">SANTUSHTI KA WAADA</span>
+            <span class="green-tag">Offline Store &bull; Order on Call</span>
+          </div>
+          <div class="hero-cta-row">
+            <a href="tel:+919832230329" class="btn-hero-call">
+              Call to Order: +91 9832230329
+            </a>
+            <a href="products.html" class="btn-hero-secondary">Browse Full Price List (64 Items)</a>
+          </div>
+        </div>
+    </section>
+
+    <!-- Browse by Category Overview -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SHOP BY DEPARTMENT</span>
+            <h2>Explore Our Store Categories</h2>
+            <p class="section-desc">Select a department below to jump directly to its full price list on the Products page.</p>
+          </div>
+          <a href="products.html" class="btn-directions">View All 64 Products &rarr;</a>
+        </div>
+
+        <div class="cat-overview-grid" id="homeCategoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Popular Picks Preview -->
+    <section class="section-pad" style="background:#f5f1e6; border-top:1px solid #e2e8f0; border-bottom:1px solid #e2e8f0;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">POPULAR IN DURGAPUR</span>
+            <h2>Featured Everyday Picks</h2>
+            <p class="section-desc">Add items to your Call List and dial <strong>+91 9832230329</strong> for fast doorstep delivery.</p>
+          </div>
+          <a href="products.html" class="btn-call-outline">See Full Catalog &rarr;</a>
+        </div>
+
+        <div class="products-grid" id="featuredProductsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <div class="logo-badge amber-bg">FSW</div>
+          <div>
+            <h3>FAMILY SHOPPING WORLD</h3>
+            <span>City Centre, Durgapur</span>
+          </div>
+        </div>
+        <p>Your friendly offline neighbourhood store for daily groceries, juices, traditional sweets, Amul ice creams, personal care, and festive lighting.</p>
+        <div class="footer-badges">
+          <span>Offline Store</span>
+          <span>Order on Call</span>
+          <span>4–5 km Delivery</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products &amp; Price Catalog</a></li>
+          <li><a href="delivery.html">Order on Call &amp; Delivery</a></li>
+          <li><a href="contact.html">Store Location &amp; Map</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Store Timings &amp; Service</h4>
+        <ul>
+          <li><strong>Hours:</strong> 8:30 AM – 9:30 PM</li>
+          <li><strong>Open:</strong> All 7 Days of the Week</li>
+          <li><strong>Parking:</strong> Available right in front of store</li>
+          <li><strong>Delivery:</strong> Within 4–5 km radius</li>
+          <li><strong>Phone:</strong> <a href="tel:+919832230329">+91 9832230329</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Store Address</h4>
+        <p>Family Shopping World, Kali Mandir Road, Bengal Ambuja Street, beside Jora Hath Circle, City Centre, Durgapur, West Bengal – 713216</p>
+       
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 FAMILY SHOPPING WORLD, Durgapur. All rights reserved.</span>
+        <span>Order on Call: <a href="tel:+919832230329">+91 9832230329</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-sticky-bar">
+    <button type="button" class="mobile-list-btn" id="mobileListBtn">
+      Call List (<span id="mobileListCount">0</span>)
+    </button>
+    <a href="tel:+919832230329" class="mobile-call-btn">
+      Call Store: +91 9832230329
+    </a>
+  </div>
+
+  <!-- Slide-out Call List Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="call-drawer" id="callDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h3>Your Call-Order List</h3>
+        <p>Read these items when calling +91 9832230329</p>
+      </div>
+      <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer">
+      <div class="drawer-total-row">
+        <span>Estimated Total (<span id="drawerItemCount">0</span> items)</span>
+        <strong id="drawerTotalAmount">₹0</strong>
+      </div>
+      <div class="drawer-actions">
+        <button type="button" class="btn-clear-list" id="clearListBtn">Clear List</button>
+        <a href="tel:+919832230329" class="btn-drawer-call">Call +91 9832230329</a>
+      </div>
+    </div>
+  </aside>
+
+  <script src="catalog.js"></script>
+  <script>
+    function renderFeaturedProducts() {
+      const featuredIds = ["bev-5", "swt-1", "cook-1", "dairy-1", "home-1", "ice-5", "ice-20", "pc-4", "pc-10"];
+      const grid = document.getElementById("featuredProductsGrid");
+      if (!grid) return;
+      const items = featuredIds.map(id => findProductById(id)).filter(Boolean);
+      grid.innerHTML = items.map(p => renderProductCard(p)).join("");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const catGrid = document.getElementById("homeCategoryGrid");
+      if (catGrid) {
+        catGrid.innerHTML = CATEGORIES.map(cat => `
+          <a href="products.html?cat=${cat.id}" class="cat-overview-card">
+            <div>
+              <h3>${cat.name}</h3>
+              <span>${cat.products.length} ${cat.products.length === 1 ? "Product" : "Products"} Listed</span>
+            </div>
+            <div class="cat-arrow">&rarr;</div>
+          </a>
+        `).join("");
+      }
+      renderFeaturedProducts();
+    });
+  </script>
+</body>
+</html>
